@@ -9,9 +9,13 @@ I'm planning to do a interactive installation, use processing to create a univer
 
 Plan:
 -11/16 demo 1-processing part1
+
 -11/20 demo 2 processing part2, get a leap motion hardware and search for the way to connect it.
+
 -11/23 visual complete,hardware test (connect to leap motion)
+
 -11/27 demo 3 hardware test complete.
+
 -11/30 bug fixes
 
 
