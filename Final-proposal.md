@@ -1,4 +1,5 @@
   I want to create a work that can let audience interact with the "universe" which I created by processing. I'am always have visions of the universe since I was a child, dreaming about shuttling in space. Meanwhile, I think the endless stars can relax people from stress. 
+This is the reference of the space: [http://herseasidethoughts.tumblr.com/post/97363832279](pic)
 
   I'm planning to do a interactive installation, use processing to create a universe and use leap motion or arduino sensor to capture gesture. Audience can use their hand to control either going forward or backward in the universe. It will probably be exhibited by computer or Ipad. 
 
